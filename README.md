@@ -171,3 +171,11 @@ GPL-3.0 - See [LICENSE](LICENSE)
 ---
 
 *Blockchain security tool for DeFi protection.* 🔐💎
+
+## Who this is for
+
+RugPull Scanner is a defensive smart-contract analysis project for triaging Ethereum and DeFi risk indicators such as honeypot behavior, suspicious permissions, and scam-token patterns. It does not replace a professional contract audit or investment research.
+
+## Why star this repository
+
+Star this project if Web3 security, smart-contract analysis, Ethereum tooling, or defensive DeFi research is relevant to your work.
